@@ -1,0 +1,11 @@
+timestamp,level,service,ip,message
+2025-08-08 10:00:00,INFO,auth,192.168.1.10,User login success: user=alice
+2025-08-08 10:00:05,ERROR,payment,192.168.1.20,Timeout while calling payment gateway
+2025-08-08 10:00:06,ERROR,payment,192.168.1.20,Timeout while calling payment gateway
+2025-08-08 10:01:00,INFO,auth,192.168.1.11,User login success: user=bob
+2025-08-08 10:02:00,WARNING,api,192.168.1.30,Slow response time
+2025-08-08 10:03:12,ERROR,auth,192.168.1.50,Failed login attempt: user=unknown
+2025-08-08 10:03:13,ERROR,auth,192.168.1.50,Failed login attempt: user=unknown
+2025-08-08 10:03:14,ERROR,auth,192.168.1.50,Failed login attempt: user=unknown
+2025-08-08 10:10:00,INFO,cron,127.0.0.1,Daily job finished
+2025-08-08 10:11:00,ERROR,db,192.168.1.20,Deadlock detected on table orders

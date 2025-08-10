@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Analiz Sonuçları</title>
+  </head>
+  <body class="p-4">
+    <div class="container">
+      <h1>Analiz Sonuçları</h1>
+      <div class="row">
+        <div class="col-md-7">
+          <h4>Grafik</h4>
+          <img src="/{{ plot_file }}" class="img-fluid" alt="plot">
+        </div>
+        <div class="col-md-5">
+          <h4>AI Özet</h4>
+          <pre>{{ summary }}</pre>
+        </div>
+      </div>
+      <hr>
+      <h4>Detaylı Tablo</h4>
+      <div>{{ table | safe }}</div>
+      <a href="/" class="btn btn-secondary mt-3">Yeni Analiz</a>
+    </div>
+  </body>
+</html>
